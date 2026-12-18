@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>ej2</title>
+    <script src="../js/ej2.js" defer></script>
+    <link rel="stylesheet" href="../formularios.css">
+</head>
+<body>
+<form class="formulario" action="RecibeDatos.html" method="get" id="reserva">
+    <div class="fila">
+    <label for="nombre">Nombre</label>
+    <input type="text" name="nombre" id="nombre" required minlength="3">
+    <span id="error-nombre"></span>
+    </div>
+
+
+    <div class="fila">
+    <label for="personas">Personas</label>
+    <input type="number" name="personas" id="personas" min="1" max="4" required>
+    <span id="error-personas"></span>
+    </div>
+
+    <div class="fila">
+    <label for="fecha">Fecha</label>
+    <input type="date" name="fecha" id="fecha" required>
+    <span id="error-fecha"></span>
+    </div>
+
+
+    <div class="fila">
+    <label for="hora">Hora</label>
+    <input type="time" id="hora" name="hora" min="09:00" max="14:00" step="3600" required>
+    <span id="error-hora"></span>
+    </div>
+
+
+    <div class="fila">
+    <label for="deportes">Deportes</label>
+    <select name="deportes" id="deportes" required>
+        <option value="" name="seleccionDeporte" id="seleccionDeporte">Seleccione un deporte</option>
+        <option value="futbol" name="futbol" id="futbol">Fútbol</option>
+        <option value="baloncesto" name="baloncesto" id="baloncesto">Baloncesto</option>
+        <option value="tenis" name="tenis" id="tenis">Tenis</option>
+    </select>
+    <span id="error-deportes"></span>
+    </div>
+
+
+    <div class="fila">
+    <span>Nivel</span>
+    <div id="nivel">
+        <input type="radio" name="nivel" id="iniciacion" value="1" required>
+        <label for="iniciacion">Iniciación</label>
+
+        <input type="radio" name="nivel" id="avanzado" value="2">
+        <label for="avanzado">Avanzado</label>
+    </div>
+    <span id="error-nivel"></span>
+    </div>
+
+
+    <div class="fila">
+    <label for="senial">Señal</label>
+    <input type="number" name="senial" id="senial" min="9.50" step = "0.01" required>
+    <span id="error-senial"></span>
+    </div>
+
+    <button type="submit">Reserva</button>
+
+</form>
+</body>
+</html>

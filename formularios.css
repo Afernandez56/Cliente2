@@ -1,0 +1,83 @@
+/* Contenedor común*/
+.formulario {
+  max-width: 42rem;
+  margin: 2rem auto;
+  padding: 1.25rem;
+  border: 1px solid #cbd5e1;
+  border-radius: .5rem;
+  color: #172033;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+.formulario h1 { margin-top: 0; font-size: 1.5rem; }
+.formulario > label { display: block; }
+
+/* Campos de texto, campos numéricos, listas y áreas de texto */
+.formulario input:not([type="checkbox"]):not([type="radio"]),
+.formulario select,
+.formulario textarea {
+  box-sizing: border-box;
+  width: min(100%, 20rem);
+  margin-bottom: .75rem;
+  padding: .4rem .55rem;
+  border: 2px solid #64748b;
+  border-radius: .25rem;
+  background: white;
+  color: inherit;
+  font: inherit;
+}
+/* Grupos de casillas y botones de opción */
+.formulario fieldset { margin: 0 0 .75rem; border: 1px solid #94a3b8; }
+.formulario fieldset label { display: inline-block; margin-right: .75rem; }
+.formulario button {
+  padding: .45rem .75rem;
+  border: 1px solid #1e40af;
+  border-radius: .25rem;
+  background: #1e40af;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+.formulario > button {
+  display: block;
+}
+.formulario button:focus-visible,
+.formulario input:focus-visible {
+  outline: 2px solid #1e40af;
+  outline-offset: 2px;
+}
+/* Filas de controles, avisos y resultados */
+.formulario .botones, .formulario .fila {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .75rem;
+}
+.formulario .aviso {
+  color: #a31515;
+}
+
+.formulario .resumen {
+  display: block;
+  margin-top: .75rem;
+  white-space: pre-wrap;
+}
+
+/* Aviso debajo del control. Uso: class="fila fila-aviso". */
+.formulario .fila-aviso {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: .3rem;
+  margin-bottom: 1.25rem;
+}
+.formulario .fila-aviso input:not([type="radio"]), .formulario .fila-aviso select {
+  margin-bottom: 0;
+}
+.formulario .fila-aviso .aviso {
+  color: #96243a;
+  font-size: .9rem;
+  line-height: 1.4;
+}
+.formulario .fila-aviso .aviso:empty { display: none; }
+.formulario .fila-aviso .opciones { display: flex; flex-wrap: wrap; gap: .5rem; }
+.formulario fieldset .fila-aviso { margin-bottom: .35rem; }
+.formulario fieldset:has(.fila-aviso) { margin-bottom: 1.25rem; }

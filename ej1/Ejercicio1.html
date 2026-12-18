@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ej1</title>
+    <link rel="stylesheet" href="../formularios.css">
+</head>
+<body>
+<form class="formulario" method="get" action="RecibeDatos.html">
+    <label for="nombre">Nombre</label>
+    <input type="text" name="nombre" id="nombre" maxlength="30">
+    <label for="correo">Correo</label>
+    <input type="email" name="correo" id="correo" required>
+    <!-- Si se escribe el correo mal o se deja en blanco saldrá el tooptip -->
+    <label for="asunto">Asunto</label>
+    <input type="text" name="asunto" id="asunto" required minlength="3" maxlength="80">
+    <!-- Si no se escribe en este campo  o la longitud en caracteres no es correcta saldrá el tooptip -->
+    <label for="mensaje">Mensaje</label>
+    <textarea minlength="10" maxlength="500" required name="mensaje" id="mensaje"></textarea>
+    <!-- Si no se escribe en este campo  o la longitud en caracteres no es correcta saldrá el tooptip -->
+    <button type="submit" name="boton" id="boton">Enviar mensaje</button>
+
+</form>
+</body>
+</html>
